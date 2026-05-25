@@ -42,3 +42,29 @@ def calcular_precio_final(categoria_producto, precio_base, categoria_objetivo, u
 
 categoria_objetivo = "Ejecutivos"
 umbral_precio = 35000
+
+# Salida
+# =====================================
+# MOSTRAR RESULTADOS
+# =====================================
+
+print("====MENU DEL RESTAURANTE JM====\n")
+
+for producto in munu:
+    
+    nombre = producto[0]
+    categoria = producto[1]
+    precio_base = producto[2]
+
+    precio_final = calcular_precio_final(
+        categoria, 
+        precio_base,
+        categoria_objetivo,
+        umbral_precio
+        )
+    
+    print(f"Producto: {nombre}")
+    print(f"Categoria: {categoria}")
+    print(f"Precio Base: ${precio_base}")
+    print(f"Precio Final: ${precio_final}")
+    print("-------------------------------")
