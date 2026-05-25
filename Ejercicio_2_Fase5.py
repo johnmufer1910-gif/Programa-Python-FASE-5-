@@ -34,3 +34,11 @@ def calcular_precio_final(categoria_producto, precio_base, categoria_objetivo, u
         precio_final = precio_base
 
     return round(precio_final, 2)
+
+# Logica de negocio
+# =====================================
+# CONFIGURACION DE LA PROMOCION
+# =====================================
+
+categoria_objetivo = "Ejecutivos"
+umbral_precio = 35000
